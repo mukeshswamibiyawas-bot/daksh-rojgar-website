@@ -57,6 +57,11 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://mukeshswamibiyawas-bot.github.io/daksh-rojgar-website/job.html?id=7b4ac750-8875-46d1-802f-fc1b8cd88394</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://mukeshswamibiyawas-bot.github.io/daksh-rojgar-website/job.html?id=e3f36891-c882-40c6-910b-bbad29ead5f2</loc>
     <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
@@ -260,6 +265,36 @@
     <loc>https://mukeshswamibiyawas-bot.github.io/daksh-rojgar-website/job.html?id=c877ea46-95d9-4301-9fcd-9ce04f3a123a</loc>
     <lastmod>2026-09-03</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mukeshswamibiyawas-bot.github.io/daksh-rojgar-website/post.html?id=28a3ef7a-883f-4348-a4ae-d9822f267b26</loc>
+    <lastmod>2026-12-30</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mukeshswamibiyawas-bot.github.io/daksh-rojgar-website/post.html?id=11dcb2cb-2896-404a-af24-30da2bce5d96</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mukeshswamibiyawas-bot.github.io/daksh-rojgar-website/post.html?id=bc2ccc7b-3d32-417f-a0f7-fc65085be826</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mukeshswamibiyawas-bot.github.io/daksh-rojgar-website/post.html?id=8d9281e7-8524-4f9f-a674-1054dd86a3a6</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mukeshswamibiyawas-bot.github.io/daksh-rojgar-website/post.html?id=0acb785c-fce2-4e15-aa65-363d93e2041f</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mukeshswamibiyawas-bot.github.io/daksh-rojgar-website/post.html?id=978057cd-4e89-4429-8437-7a0f72ad3dfa</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://mukeshswamibiyawas-bot.github.io/daksh-rojgar-website/post.html?id=072d64c9-c59b-4ed5-8b9e-5719f7d53cbb</loc>
@@ -479,36 +514,6 @@
   <url>
     <loc>https://mukeshswamibiyawas-bot.github.io/daksh-rojgar-website/post.html?id=bd5080aa-5cc2-409f-8628-a85090415319</loc>
     <lastmod>2026-09-29</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://mukeshswamibiyawas-bot.github.io/daksh-rojgar-website/post.html?id=cbc2af89-4272-4b48-b5a9-53ba0a232215</loc>
-    <lastmod>2026-09-29</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://mukeshswamibiyawas-bot.github.io/daksh-rojgar-website/post.html?id=d4917078-3a10-4c84-b6f6-da69773becde</loc>
-    <lastmod>2026-09-24</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://mukeshswamibiyawas-bot.github.io/daksh-rojgar-website/post.html?id=8acbf786-7766-4690-837c-6646773bccf0</loc>
-    <lastmod>2026-09-24</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://mukeshswamibiyawas-bot.github.io/daksh-rojgar-website/post.html?id=c57f8c87-1d33-41c5-95fd-75218df7131b</loc>
-    <lastmod>2026-09-24</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://mukeshswamibiyawas-bot.github.io/daksh-rojgar-website/post.html?id=ce2a3dfb-e849-4f48-b98b-604660a7fd8a</loc>
-    <lastmod>2026-09-22</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://mukeshswamibiyawas-bot.github.io/daksh-rojgar-website/post.html?id=e0efab04-ce7e-4a54-8b9e-826478535e6e</loc>
-    <lastmod>2026-09-19</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>
